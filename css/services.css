@@ -1,0 +1,294 @@
+/* Services Page Specific Styles */
+
+.services-detail-section {
+    padding: 4rem 0;
+    background: var(--bg-primary);
+}
+
+.service-detail {
+    margin-bottom: 6rem;
+    scroll-margin-top: 100px;
+}
+
+.service-detail:last-child {
+    margin-bottom: 0;
+}
+
+.service-detail-header {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.service-icon-large {
+    width: 100px;
+    height: 100px;
+    background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 10px 30px var(--shadow);
+}
+
+.service-icon-large svg {
+    width: 50px;
+    height: 50px;
+    color: var(--fg-primary);
+}
+
+.service-detail-header h2 {
+    font-size: 3rem;
+    font-weight: 900;
+    color: var(--fg-primary);
+    margin: 0;
+}
+
+.service-subtitle {
+    font-size: 1.2rem;
+    color: var(--accent-2);
+    margin-top: 0.5rem;
+}
+
+.service-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 3rem;
+    background: var(--bg-secondary);
+    padding: 3rem;
+    border-radius: 20px;
+    border: 1px solid rgba(75, 165, 241, 0.1);
+}
+
+.service-description h3 {
+    font-size: 2rem;
+    color: var(--accent-1);
+    margin-bottom: 1rem;
+}
+
+.service-description > p {
+    color: var(--accent-3);
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+.service-list {
+    margin-bottom: 2rem;
+}
+
+.service-list h4 {
+    font-size: 1.3rem;
+    color: var(--fg-primary);
+    margin-bottom: 1rem;
+}
+
+.service-list ul {
+    list-style: none;
+    padding: 0;
+}
+
+.service-list li {
+    color: var(--accent-3);
+    padding: 0.8rem 0;
+    border-bottom: 1px solid rgba(75, 165, 241, 0.05);
+    font-size: 1.05rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.service-list li:last-child {
+    border-bottom: none;
+}
+
+.service-brands {
+    margin-top: 2rem;
+}
+
+.service-brands h4 {
+    font-size: 1.3rem;
+    color: var(--fg-primary);
+    margin-bottom: 1rem;
+}
+
+.brand-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+}
+
+.brand-tags span {
+    background: var(--bg-primary);
+    color: var(--accent-1);
+    padding: 0.6rem 1.2rem;
+    border-radius: 20px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border: 1px solid rgba(75, 165, 241, 0.2);
+    transition: all 0.3s ease;
+}
+
+.brand-tags span:hover {
+    background: var(--accent-1);
+    color: var(--fg-primary);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px var(--shadow);
+}
+
+.service-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.service-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.service-image img:hover {
+    transform: scale(1.05);
+}
+
+.service-image-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.service-image-grid img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.service-image-grid img:hover {
+    transform: scale(1.05);
+}
+
+/* CTA Section */
+.services-cta {
+    background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
+    padding: 5rem 0;
+    text-align: center;
+}
+
+.cta-content h2 {
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 1rem;
+    color: var(--fg-primary);
+}
+
+.cta-content p {
+    font-size: 1.3rem;
+    margin-bottom: 2rem;
+    color: var(--fg-primary);
+    opacity: 0.9;
+}
+
+.cta-content .btn-primary {
+    background: var(--fg-primary);
+    color: var(--accent-1);
+}
+
+.cta-content .btn-primary:hover {
+    background: var(--bg-primary);
+    color: var(--fg-primary);
+}
+
+.cta-content .btn-secondary {
+    background: transparent;
+    color: var(--fg-primary);
+    border-color: var(--fg-primary);
+}
+
+.cta-content .btn-secondary:hover {
+    background: var(--fg-primary);
+    color: var(--accent-1);
+}
+
+/* Responsive Design */
+@media (max-width: 968px) {
+    .service-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .service-detail-header h2 {
+        font-size: 2.5rem;
+    }
+    
+    .service-description h3 {
+        font-size: 1.8rem;
+    }
+    
+    .cta-content h2 {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .service-detail-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .service-detail-header h2 {
+        font-size: 2rem;
+    }
+    
+    .service-icon-large {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .service-icon-large svg {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .service-content {
+        padding: 2rem;
+    }
+    
+    .cta-content h2 {
+        font-size: 2rem;
+    }
+    
+    .cta-content .cta-buttons {
+        flex-direction: column;
+    }
+    
+    .cta-content .btn-primary,
+    .cta-content .btn-secondary {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+@media (max-width: 480px) {
+    .service-detail-header h2 {
+        font-size: 1.8rem;
+    }
+    
+    .service-description h3 {
+        font-size: 1.5rem;
+    }
+    
+    .service-content {
+        padding: 1.5rem;
+    }
+    
+    .brand-tags span {
+        font-size: 0.85rem;
+        padding: 0.5rem 1rem;
+    }
+}
